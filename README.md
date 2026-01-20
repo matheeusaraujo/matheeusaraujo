@@ -72,27 +72,27 @@ Acredito em código limpo, arquitetura bem definida e entrega de valor real.
   <table style="width: 100%; border: 2px solid #1e40af; border-radius: 12px; padding: 20px; background: #0f172a;">
     <tr>
       <td align="center">
-        <h2 style="color:#60a5fa; margin-bottom: 8px;">📝 Cadastro de Usuarios</h2>
-        <a href="https://github.com/matheeusaraujo/cadastro-usuarios" target="_blank">
+        <h2 style="color:#60a5fa; margin-bottom: 8px;">🍔 DevBurger Interface</h2>
+        <a href="https://github.com/matheeusaraujo/devburger-interface" target="_blank">
           <img src="https://img.shields.io/badge/VER%20PROJETO-1e3a8a?style=for-the-badge&logo=github&logoColor=white" />
         </a>
         <p style="color:#cbd5e1; font-size:10px; margin-top: 15px;">
-          <strong>Stack:</strong> React • TypeScript • Node.js • MongoDB • Tanstack Query
+          <strong>Stack:</strong> React • Vite • JavaScript • Styled Components • React Router • Axios
         </p>
         <p style="color:#94a3b8; font-size:19px; max-width: 500px;">
-        CRUD completo com integração de frontend e backend.
+        Interface da aplicação DevBurger, consumindo a API DevBurger (backend).
         </p>
       </td>
       <td align="center">
-        <h2 style="color:#60a5fa; margin-bottom: 8px;">📚 StudyHub- Plataforma de Estudos </h2>
-        <a href="https://github.com/joaobrxyz/studyhub" target="_blank">
+        <h2 style="color:#60a5fa; margin-bottom: 8px;">🍔 DevBurger API </h2>
+        <a href="https://github.com/matheeusaraujo/devburger-api" target="_blank">
           <img src="https://img.shields.io/badge/VER%20PROJETO-1e3a8a?style=for-the-badge&logo=github&logoColor=white" />
         </a>
         <p style="color:#cbd5e1; font-size:10px; margin-top: 15px;">
-          <strong>Stack:</strong> Angular • TypeScript • HTML • CSS
+          <strong>Stack:</strong> Node.js • Express.js • JavaScript • Sequelize • Banco de Dados SQL
         </p>
         <p style="color:#94a3b8; font-size:19px; max-width: 500px;">
-        Plataforma completa de simulados e estudos.
+        O DevBurger API é o backend de uma aplicação de hamburgueria.
         </p>
       </td>
     </tr>
