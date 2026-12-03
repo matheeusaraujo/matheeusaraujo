@@ -15,9 +15,11 @@ Estou em transição de carreira para tecnologia. Venho de mais de sete anos em 
 ## Tecnologias
 
 **Com prática nos meus projetos**
+
 JavaScript · TypeScript · React · Vite · React Router · Styled Components · Axios · Node.js · Express · SQL (Sequelize) · JWT · Git e GitHub
 
 **Contato em estudos e projetos acadêmicos**
+
 Angular · Vue.js · Java · Spring Boot · MongoDB · Docker
 
 ---
